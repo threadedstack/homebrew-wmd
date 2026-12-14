@@ -1,127 +1,127 @@
-# wmd 0.1.135 (commit 4ae28f871520243059666c8e0e51b9c6f400ac86), made by wmd's scripts/release.sh. Unsigned: no Developer ID, not notarized.
+# wmd 0.1.136 (commit 4540327bbed7a4e2903a44d23856ac4123633432), made by wmd's scripts/release.sh. Unsigned: no Developer ID, not notarized.
 class Wmd < Formula
   desc "Docker Engine API compatible daemon and CLI that runs Linux containers in WebAssembly"
   homepage "https://github.com/threadedstack/wmd-releases"
-  url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/wmd", using: :nounzip
-  version "0.1.135"
-  sha256 "945907aea4cd7fd1a3b28ea82e08f062aa676c5a13e04e2fceb6815ff946afc0"
+  url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/wmd", using: :nounzip
+  version "0.1.136"
+  sha256 "2da61b29d00cf9e5b032a60e8c01259dad7529d070a8de1e61e6d591406026de"
 
   depends_on arch: :arm64
   depends_on :macos
 
   resource "wmdd" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/wmdd", using: :nounzip
-    sha256 "8d0e77d5f6faafcdb29b89fd008fd1dee4a20e940c0c34f05c097d3296c4384c"
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/wmdd", using: :nounzip
+    sha256 "d7414d30ee79f4ccf937250e78d1813ecf16c4b9aefaef4dac0286ee5d7104c0"
   end
 
   resource "wmd-run" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/wmd-run", using: :nounzip
-    sha256 "bdd8f8b878dfe66502c2149b55be3c3e2d72447a61d26832511f8654d08d5263"
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/wmd-run", using: :nounzip
+    sha256 "dde1005a703d898b8408f3a715852da1c7f9a0b3eaa7e05b871354bcfd9e732f"
   end
 
   resource "wmd-exe-stub" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/wmd-exe-stub", using: :nounzip
-    sha256 "412b7f72134e7c5ee1573eb0b7979fbb69e84d45f45f329717594fbc7715d54e"
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/wmd-exe-stub", using: :nounzip
+    sha256 "300141ea345549455fc494c975015d09307d664063787d685cb9c37a761da180"
   end
 
   resource "wmd-relay" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/wmd-relay", using: :nounzip
-    sha256 "bba7860936b61fb0f337e743bd8344ee11e1e26fe56be4ed7739be8a8de7f822"
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/wmd-relay", using: :nounzip
+    sha256 "0463d4bd5c5908de933c230bfd8cd55c8e4f555456a2b86d91b6a754d93b8178"
   end
 
   resource "vm.wasm" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/vm.wasm", using: :nounzip
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/vm.wasm", using: :nounzip
     sha256 "c36a786c6ab8ccb7531e6cc913ae08ebc27a0300d5ead423095fa1b82e9c4d64"
   end
 
   resource "Image" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/Image", using: :nounzip
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/Image", using: :nounzip
     sha256 "647f2b7e7168a58b11c3ba20a2e3523424f213aa0fbbd2a62fe2a773ee2e0fdc"
   end
 
   resource "Image-4k" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/Image-4k", using: :nounzip
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/Image-4k", using: :nounzip
     sha256 "9108abc9f0ee621ac5ca326cf3d6b2e77c8043c22754cb3162bfc3c8cf92d534"
   end
 
   resource "initramfs.cpio.gz" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/initramfs.cpio.gz", using: :nounzip
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/initramfs.cpio.gz", using: :nounzip
     sha256 "d1670bb3951ee11bd9ac4a706b8ef6e3f8f7780fd6385b4064d1454e0a9e9f3b"
   end
 
   resource "features" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/features", using: :nounzip
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/features", using: :nounzip
     sha256 "4dc6f2a114c7c87a67eb9f0fe53c52b6b8128bb30830a6be498432a3701587f4"
   end
 
   resource "config" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/config", using: :nounzip
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/config", using: :nounzip
     sha256 "0b5d7b47627a4b2c0fae2f2119f3f6ec6f15038c2d6a4068bda50f762d0c33c0"
   end
 
   resource "unk-kernel.wasm" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/unk-kernel.wasm", using: :nounzip
-    sha256 "dc4a8a518b5b904863ea85eca01dbaf5f8edbe5b5bbb81aa9b3b879f3ea16fba"
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/unk-kernel.wasm", using: :nounzip
+    sha256 "ae725e242ff68a34cdd1f4e9fb0cce3dbc11f4241908050e4c4f9c2283a698b2"
   end
 
   resource "unk-host.tar.gz" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/unk-host.tar.gz", using: :nounzip
-    sha256 "8e78c39f6eac429572e5b2594276d245ad06f19d17ff36c84517236fdc6bb361"
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/unk-host.tar.gz", using: :nounzip
+    sha256 "f068e7d5462bc6888237935482c27d60b09421049b149869f825891d82e8e29a"
   end
 
   resource "unk-upper.kwsparse.gz" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/unk-upper.kwsparse.gz", using: :nounzip
-    sha256 "d645cd793ded2af8b4d93ba1f146ba088cf7215bb60f1b8c973f6cb88e2b0ac4"
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/unk-upper.kwsparse.gz", using: :nounzip
+    sha256 "10b2b3bfa51eebf1637757ac257212a521af40f29a3e8aa97b44054e6210f05f"
   end
 
   resource "unk-kernel-smp.wasm" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/unk-kernel-smp.wasm", using: :nounzip
-    sha256 "f1c0a9228a078ec5d7f4d76bb4c37ed8116dbdc0adf6be8b2f3f4607a7c15cfb"
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/unk-kernel-smp.wasm", using: :nounzip
+    sha256 "ccd9ed2dd6850a8f07af5759195cc3eb3cdab165eb76e142fe135346341c05d0"
   end
 
   resource "wmd-ccwrap-linux-arm64" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/wmd-ccwrap-linux-arm64", using: :nounzip
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/wmd-ccwrap-linux-arm64", using: :nounzip
     sha256 "2a9ceca781090c2158ca040b4c8ef11e8a44415ab1fc1e55c5a5bbcaebfdf848"
   end
 
   resource "wmd-ccshim-linux-arm64" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/wmd-ccshim-linux-arm64", using: :nounzip
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/wmd-ccshim-linux-arm64", using: :nounzip
     sha256 "82ac9102965fac03e9ec9f98978945608f7bfab984a8e50ff5e6017af15530ec"
   end
 
   resource "ccache-linux-arm64" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/ccache-linux-arm64", using: :nounzip
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/ccache-linux-arm64", using: :nounzip
     sha256 "47f20c5b7cfc04da8deda7a7787f5565f500a9885448752bdb59b7dc8d98d575"
   end
 
   resource "ccache-LICENSE.txt" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/ccache-LICENSE.txt", using: :nounzip
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/ccache-LICENSE.txt", using: :nounzip
     sha256 "53c0ac34e61c628ee04b794f530be732b6181f5571f52a8aed447a3e41a6ccde"
   end
 
   resource "ccache-SOURCE.txt" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/ccache-SOURCE.txt", using: :nounzip
-    sha256 "b4eb6c8469b104f2a71a7698beb6125129dc410e8a94a20df06dd34e74cd5d5b"
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/ccache-SOURCE.txt", using: :nounzip
+    sha256 "8b3fdb00ff7a9bf93d79f10a0734eb82b5ee4ba50010bc1826ec0ccbf23b1b4b"
   end
 
   resource "ccache-source.tar.xz" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/ccache-source.tar.xz", using: :nounzip
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/ccache-source.tar.xz", using: :nounzip
     sha256 "4c03bc840699127d16c3f0e6112e3f40ce6a230d5873daa78c60a59c7ef59d25"
   end
 
   resource "gpl-LICENSE.txt" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/gpl-LICENSE.txt", using: :nounzip
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/gpl-LICENSE.txt", using: :nounzip
     sha256 "e1035eae0e9d7791dbc1af649ae91d56d1666977b9738c570921adeef8e643de"
   end
 
   resource "gpl-SOURCE.txt" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/gpl-SOURCE.txt", using: :nounzip
-    sha256 "74b5077f7b74823b200dac66e56b93080d46296a484ad0386d4d991c0f00a1a9"
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/gpl-SOURCE.txt", using: :nounzip
+    sha256 "6cc72b427a9dbf2305e457f260610b96158e1dbfd6e49c3c17ccc3de1dab9831"
   end
 
   resource "gpl-source.tar.xz" do
-    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.135/gpl-source.tar.xz", using: :nounzip
-    sha256 "d0ef1b4ed1eba6d6d9d7455409ec22534faff2ec4d62ca9e24032b6e31815bf6"
+    url "https://github.com/threadedstack/wmd-releases/releases/download/v0.1.136/gpl-source.tar.xz", using: :nounzip
+    sha256 "02e4eab388e13581a16c93bdddd42de21d0ff225949ea9815b12038ddcc95825"
   end
 
   def install
@@ -150,6 +150,6 @@ class Wmd < Formula
   end
 
   test do
-    assert_match "build 4ae28f87", shell_output("#{bin}/wmd --version")
+    assert_match "build 4540327b", shell_output("#{bin}/wmd --version")
   end
 end
